@@ -1,0 +1,59 @@
+Loading mosques.csv...
+Reverse geocoding coordinates...
+Loading formatted geocoded file...
+Mapping counties to official U.S. Metro Areas (BLS/Census)...
+Could not fetch BLS crosswalk (HTTP Error 403: Forbidden); skipping metro_area.
+Calculating spatial density metrics...
+/home/artix/l/scrip.py:398: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.drop(columns=["_cleaned", "_core", "_key"], inplace=True, errors="ignore")
+
+Saved 2608 rows to mosques_grouped.csv.
+
+Top 15 States by Mosque Count:
+state
+New York          383
+California        307
+Texas             197
+Florida           155
+Georgia           138
+Illinois          129
+New Jersey        114
+North Carolina     86
+Michigan           78
+Pennsylvania       73
+Maryland           73
+Virginia           72
+Ohio               70
+Massachusetts      53
+Indiana            48
+Name: count, dtype: int64
+
+Breakdown by U.S. Region:
+us_region
+South             932
+Northeast         683
+Midwest           500
+West              478
+Other / Non-US     15
+Name: count, dtype: int64
+
+Spatial Density Summary (Miles):
+       nearest_mosque_miles  mosques_within_5mi  mosques_within_10mi
+count               2608.00             2608.00              2608.00
+mean                   8.86                9.07                23.60
+std                   73.87               18.21                46.92
+min                    0.00                0.00                 0.00
+25%                    0.95                0.00                 1.75
+50%                    2.54                2.00                 6.00
+75%                    5.87                6.00                17.00
+max                 3702.28               89.00               232.00
+
+Top 15 Greater Metro Areas:
+metro_area
+Unknown    2608
+Name: count, dtype: int64
+
+
+9ec0e4ca3f5c12c94495ed7939a1d5880b413de521f1691f076aeabebe363f01  mosques_grouped.csv
+fae50f7c336daab2fe8218d4c0a407c04751bef7dd54f9a484b8b0bb9545ecea  mosques.csv

@@ -1,24 +1,21 @@
 geometry,name,grouped_name,city,county,state,city_state,county_state,us_region,metro_area,nearest_mosque_miles,mosques_within_5mi,mosques_within_10mi
-POINT (139.6765535 35.6681609),Tokyo Camii & Diyanet Turkish Culture Center,Tokyo Camii Diyanet Turkish Culture,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.3,4,17
-POINT (135.1879017 34.6961945),Kobe Muslim Mosque,Generic Islamic Center / Masjid,Kobe,,Hyogo,"Kobe, Hyogo",", Hyogo",Other / Non-US,Unknown,0.0,2,2
-POINT (135.4955536 34.6512841),Masjid Istiqlal Osaka,Istiqlal Osaka,Osaka-shi,,Osaka,"Osaka-shi, Osaka",", Osaka",Other / Non-US,Unknown,0.0,5,6
+POINT (139.6765535 35.6681609),Tokyo Camii & Diyanet Turkish Culture Center,Tokyo Camii Diyanet Turkish Culture,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.3,4,16
 POINT (130.4271005 33.6199858),Fukuoka Masjid Al Nour Islamic Culture Center,Noor / Nur,Fukuoka-shi,,Fukuoka,"Fukuoka-shi, Fukuoka",", Fukuoka",Other / Non-US,Unknown,26.59,0,0
-POINT (139.7741272 35.7054196),TOKYO CENTRAL MASJID,Tokyo Camii Diyanet Turkish Culture,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.21,12,18
-POINT (139.7735832 35.6962226),Masjid Nusantara - Akihabara Tokyo,Nusantara,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.0,11,18
-POINT (139.7662036 35.6820816),Prayer Room JR East Travel Service Marunouchi North Entrance,Prayer Room Jr Travel Service Marunouchi Entrance,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.68,13,18
-POINT (139.8015514 35.721772),Asakusa Mosque,Akusa,Soka,,Saitama,"Soka, Saitama",", Saitama",Other / Non-US,Unknown,1.72,9,20
-POINT (139.7281511 35.7290281),Otsuka Masjid & Japan Islamic Trust,Otsuka Japan,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.46,10,19
-POINT (139.7667554 35.67221869999999),Matsuya Ginza prayer room R floor,Matsuya Ginza Prayer Room R Floor,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.68,13,18
-POINT (139.6962265 35.6581418),Musollah Prayer Noa Dogenzaka Level 11 Room 07,Musollah Prayer Noa Dogenzaka Level 11 Room 07,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.3,7,18
-POINT (139.7036106 35.6328695),Masjid Indonesia Tokyo,Indonesia Tokyo,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.79,8,18
-POINT (139.7735832 35.6962226),Masjid Nusantara - Akihabara Tokyo,Nusantara,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.0,11,18
-POINT (139.8427497 35.7437139),Makki Masjid Tokyo,Makki Tokyo,Matsudo,,Chiba,"Matsudo, Chiba",", Chiba",Other / Non-US,Unknown,2.76,3,16
+POINT (139.7741272 35.7054196),TOKYO CENTRAL MASJID,Tokyo Camii Diyanet Turkish Culture,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.21,11,17
+POINT (139.7662036 35.6820816),Prayer Room JR East Travel Service Marunouchi North Entrance,Prayer Room Jr Travel Service Marunouchi Entrance,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.68,12,17
+POINT (139.8015514 35.721772),Asakusa Mosque,Akusa,Soka,,Saitama,"Soka, Saitama",", Saitama",Other / Non-US,Unknown,1.72,8,19
+POINT (139.7281511 35.7290281),Otsuka Masjid & Japan Islamic Trust,Otsuka Japan,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.46,9,18
+POINT (139.7667554 35.67221869999999),Matsuya Ginza prayer room R floor,Matsuya Ginza Prayer Room R Floor,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.68,12,17
+POINT (139.6962265 35.6581418),Musollah Prayer Noa Dogenzaka Level 11 Room 07,Musollah Prayer Noa Dogenzaka Level 11 Room 07,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.3,7,17
+POINT (139.7036106 35.6328695),Masjid Indonesia Tokyo,Indonesia Tokyo,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.79,8,17
+POINT (139.7735832 35.6962226),Masjid Nusantara - Akihabara Tokyo,Nusantara,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.4,10,17
+POINT (139.8427497 35.7437139),Makki Masjid Tokyo,Makki Tokyo,Matsudo,,Chiba,"Matsudo, Chiba",", Chiba",Other / Non-US,Unknown,2.76,3,15
 POINT (139.7855591 35.8636103),Baitul Aman Masjid Complex,Baitul Aman Complex,Koshigaya,,Saitama,"Koshigaya, Saitama",", Saitama",Other / Non-US,Unknown,5.97,0,8
-POINT (139.7272675 35.765203),Madina Masjid Tokyo,Madinah / Medina,Kawaguchi,,Saitama,"Kawaguchi, Saitama",", Saitama",Other / Non-US,Unknown,2.5,5,19
-POINT (139.4983341 35.9141136),Masjid Farooq-E-Azam Juma Prayer 12:30 & 13:30,Farooq / Faruq,Kawagoe,,Saitama,"Kawagoe, Saitama",", Saitama",Other / Non-US,Unknown,6.93,0,5
+POINT (139.7272675 35.765203),Madina Masjid Tokyo,Madinah / Medina,Kawaguchi,,Saitama,"Kawaguchi, Saitama",", Saitama",Other / Non-US,Unknown,2.5,5,18
+POINT (139.4983341 35.9141136),Masjid Farooq-E-Azam Juma Prayer 12:30 & 13:30,Farooq / Faruq,Kawagoe,,Saitama,"Kawagoe, Saitama",", Saitama",Other / Non-US,Unknown,6.93,0,4
 POINT (139.6081748 35.86796229999999),Masjid Saitama - Saitama Muslim Cultural Association (SMCA),Saitama,Yono,,Saitama,"Yono, Saitama",", Saitama",Other / Non-US,Unknown,5.25,0,6
 POINT (139.6881798 35.8283789),Warabi Baitunnoor Musollah,Warabi Baitunnoor Musollah,Shimotoda,,Saitama,"Shimotoda, Saitama",", Saitama",Other / Non-US,Unknown,4.88,1,9
-POINT (139.3396578 35.9717862),MASJID USMAN,Usman,Morohongo,,Saitama,"Morohongo, Saitama",", Saitama",Other / Non-US,Unknown,0.0,2,3
+POINT (139.3396578 35.9717862),MASJID USMAN,Usman,Morohongo,,Saitama,"Morohongo, Saitama",", Saitama",Other / Non-US,Unknown,2.03,1,2
 POINT (139.0696856 36.2931962),Darussalam Kuragano,Darussalam Kuragano,Fujioka,,Gunma,"Fujioka, Gunma",", Gunma",Other / Non-US,Unknown,6.68,0,3
 POINT (139.1230617 36.2065516),Masjid - E - Ayesha Siddiqua,Generic Islamic Center / Masjid,Kodamacho-kodamaminami,,Saitama,"Kodamacho-kodamaminami, Saitama",", Saitama",Other / Non-US,Unknown,5.86,0,4
 POINT (139.3285479 36.2519624),"MALIK DINAR MASJID,OTA マリク ディナル マスジド",Malik,Menuma,,Saitama,"Menuma, Saitama",", Saitama",Other / Non-US,Unknown,4.02,2,5
@@ -27,41 +24,39 @@ POINT (139.1949772 36.2684885),Yatajima Mosque,Yatajima,Honjo,,Saitama,"Honjo, S
 POINT (139.195464 36.3294812),Masjid Isesaki مسجد,Generic Islamic Center / Masjid,Isesaki,,Gunma,"Isesaki, Gunma",", Gunma",Other / Non-US,Unknown,4.21,2,6
 POINT (139.3508993 36.4252931),Kiryu Masjid,Generic Islamic Center / Masjid,Kiryu,,Gunma,"Kiryu, Gunma",", Gunma",Other / Non-US,Unknown,7.19,0,2
 POINT (139.3765933 36.2953429),Ota Masjid,Generic Islamic Center / Masjid,Ota,,Gunma,"Ota, Gunma",", Gunma",Other / Non-US,Unknown,4.02,1,5
-POINT (139.5850708 36.3199176),Sano Masjid,Generic Islamic Center / Masjid,Sano,,Tochigi,"Sano, Tochigi",", Tochigi",Other / Non-US,Unknown,0.0,1,5
-POINT (139.5337366 36.2421283),Quba Mosque,Quba,Tatebayashi,,Gunma,"Tatebayashi, Gunma",", Gunma",Other / Non-US,Unknown,1.09,2,6
-POINT (139.5190052 36.2525908),Masjid Salaamat Tatebayashi,Salaamat Tatebayashi,Tatebayashi,,Gunma,"Tatebayashi, Gunma",", Gunma",Other / Non-US,Unknown,1.09,2,6
-POINT (139.5850708 36.3199176),Sano Masjid,Generic Islamic Center / Masjid,Sano,,Tochigi,"Sano, Tochigi",", Tochigi",Other / Non-US,Unknown,0.0,1,5
+POINT (139.5337366 36.2421283),Quba Mosque,Quba,Tatebayashi,,Gunma,"Tatebayashi, Gunma",", Gunma",Other / Non-US,Unknown,1.09,2,5
+POINT (139.5190052 36.2525908),Masjid Salaamat Tatebayashi,Salaamat Tatebayashi,Tatebayashi,,Gunma,"Tatebayashi, Gunma",", Gunma",Other / Non-US,Unknown,1.09,2,5
+POINT (139.5850708 36.3199176),Sano Masjid,Generic Islamic Center / Masjid,Sano,,Tochigi,"Sano, Tochigi",", Tochigi",Other / Non-US,Unknown,5.93,0,4
 POINT (139.2218157 36.4180384),"Minhaj-ul-Quran Islamic Center, Maebashi City, Gunma",Quran,Omamacho-omama,,Gunma,"Omamacho-omama, Gunma",", Gunma",Other / Non-US,Unknown,6.29,0,3
 POINT (139.3234804 35.6647732),Masjid Hachioji,Generic Islamic Center / Masjid,Hachioji,,Tokyo,"Hachioji, Tokyo",", Tokyo",Other / Non-US,Unknown,5.33,0,3
 POINT (140.0592194 35.8154146),Shiroi Masjid,Generic Islamic Center / Masjid,Shiroi,,Chiba,"Shiroi, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,3
-POINT (140.1344064 35.6651297),Chiba Mosque / Masjid Juma Prayer 12:30,Juma Prayer 12,Yotsukaido,,Chiba,"Yotsukaido, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,5
-POINT (140.1992012 35.6048596),Aysha Masjid/Mosque,Aisha,Yotsukaido,,Chiba,"Yotsukaido, Chiba",", Chiba",Other / Non-US,Unknown,0.0,1,6
+POINT (140.1344064 35.6651297),Chiba Mosque / Masjid Juma Prayer 12:30,Juma Prayer 12,Yotsukaido,,Chiba,"Yotsukaido, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,4
+POINT (140.1992012 35.6048596),Aysha Masjid/Mosque,Aisha,Yotsukaido,,Chiba,"Yotsukaido, Chiba",", Chiba",Other / Non-US,Unknown,5.47,0,5
 POINT (139.9178501 35.8016003),Masjid Al Quds Islamic Circle Of Japan مسجد القدس اسلامک سرکل آف جاپان,Quds,Matsudo,,Chiba,"Matsudo, Chiba",", Chiba",Other / Non-US,Unknown,4.94,1,6
 POINT (139.9693071 35.8596724),Kashiwa Masjid,Generic Islamic Center / Masjid,Kashiwa,,Chiba,"Kashiwa, Chiba",", Chiba",Other / Non-US,Unknown,4.94,1,3
 POINT (139.7026393 35.9313925),Iwatsuki masjid SAITAMA DAR UL ULOOM,Saitama,Iwatsuki,,Saitama,"Iwatsuki, Saitama",", Saitama",Other / Non-US,Unknown,6.59,0,4
 POINT (139.6012787 35.5442012),Yokohama Grand Masjid,Generic Islamic Center / Masjid,Yokohama,,Kanagawa,"Yokohama, Kanagawa",", Kanagawa",Other / Non-US,Unknown,5.42,0,7
-POINT (139.7170964 35.5644404),Kamata Masjid,Kamata,Kawasaki,Kawasaki-shi,Kanagawa,"Kawasaki, Kanagawa","Kawasaki-shi, Kanagawa",Other / Non-US,Unknown,4.79,1,13
+POINT (139.7170964 35.5644404),Kamata Masjid,Kamata,Kawasaki,Kawasaki-shi,Kanagawa,"Kawasaki, Kanagawa","Kawasaki-shi, Kanagawa",Other / Non-US,Unknown,4.79,1,12
 POINT (139.4994667 35.5002816),As-Solihin Yokohama Mosque,Yokohama,Minami-rinkan,,Kanagawa,"Minami-rinkan, Kanagawa",", Kanagawa",Other / Non-US,Unknown,4.14,1,4
-POINT (139.8622534 35.65715),Tokyo Nishikasai Masjid,Tokyo Nishikasai,Urayasu,,Tokyo,"Urayasu, Tokyo",", Tokyo",Other / Non-US,Unknown,5.19,0,15
-POINT (139.3470791 35.9430549),THE MOROYAMA TABLIG MASJID مسجد التبليغ مروياما,Moroyama Tablig,Morohongo,,Saitama,"Morohongo, Saitama",", Saitama",Other / Non-US,Unknown,2.03,2,3
+POINT (139.8622534 35.65715),Tokyo Nishikasai Masjid,Tokyo Nishikasai,Urayasu,,Tokyo,"Urayasu, Tokyo",", Tokyo",Other / Non-US,Unknown,5.19,0,14
+POINT (139.3470791 35.9430549),THE MOROYAMA TABLIG MASJID مسجد التبليغ مروياما,Moroyama Tablig,Morohongo,,Saitama,"Morohongo, Saitama",", Saitama",Other / Non-US,Unknown,2.03,1,2
 POINT (139.2728746 35.5301443),DARUL MUSHAF AL ISLAMIYAH,Darul Mushaf Islamiyah,Zama,,Kanagawa,"Zama, Kanagawa",", Kanagawa",Other / Non-US,Unknown,3.38,1,3
 POINT (139.3286629 35.5482426),"Masjid Tuba Tana, Sagamihara",Tuba Tana Sagamihara,Zama,,Kanagawa,"Zama, Kanagawa",", Kanagawa",Other / Non-US,Unknown,3.38,1,4
 POINT (139.3830387 35.4641468),EBINA MASJID,Ebina,Zama,,Kanagawa,"Zama, Kanagawa",", Kanagawa",Other / Non-US,Unknown,6.57,0,4
 POINT (138.7615801 35.5077183),Fujikawaguchiko Masjid （ 富士河口湖マスジド ）,Generic Islamic Center / Masjid,Fujikawaguchiko,,Yamanashi,"Fujikawaguchiko, Yamanashi",", Yamanashi",Other / Non-US,Unknown,5.64,0,1
 POINT (140.4005485 35.6408474),Toda Islamic Center,Toda,Naruto,,Chiba,"Naruto, Chiba",", Chiba",Other / Non-US,Unknown,2.53,2,4
-POINT (140.356389 35.633788),Sammu Masjid,Sammu,Yachimata,,Chiba,"Yachimata, Chiba",", Chiba",Other / Non-US,Unknown,0.34,2,6
-POINT (140.3569171 35.628855),"Chiba masjid,Hyuga Mosque / Taqwa Masjid (Chiba Markaz)",Taqwa,Yachimata,,Chiba,"Yachimata, Chiba",", Chiba",Other / Non-US,Unknown,0.34,2,6
-POINT (140.2802421 35.6852827),MASJID AL-KARIMA ENOKIDO,Karima Enokido,Shisui,,Chiba,"Shisui, Chiba",", Chiba",Other / Non-US,Unknown,5.56,0,6
-POINT (140.1992012 35.6048596),Aysha Masjid/Mosque,Aisha,Yotsukaido,,Chiba,"Yotsukaido, Chiba",", Chiba",Other / Non-US,Unknown,0.0,1,6
-POINT (140.1041893 35.6221561),Chiba Islamic Cultural Center,Generic Islamic Center / Masjid,Chiba,,Chiba,"Chiba, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,3
+POINT (140.356389 35.633788),Sammu Masjid,Sammu,Yachimata,,Chiba,"Yachimata, Chiba",", Chiba",Other / Non-US,Unknown,0.34,2,5
+POINT (140.3569171 35.628855),"Chiba masjid,Hyuga Mosque / Taqwa Masjid (Chiba Markaz)",Taqwa,Yachimata,,Chiba,"Yachimata, Chiba",", Chiba",Other / Non-US,Unknown,0.34,2,5
+POINT (140.2802421 35.6852827),MASJID AL-KARIMA ENOKIDO,Karima Enokido,Shisui,,Chiba,"Shisui, Chiba",", Chiba",Other / Non-US,Unknown,5.56,0,5
+POINT (140.1041893 35.6221561),Chiba Islamic Cultural Center,Generic Islamic Center / Masjid,Chiba,,Chiba,"Chiba, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,2
 POINT (140.479182 35.729429),NARITA MOSQUE/NARITA MASJID,Narita,Yokaichiba,,Chiba,"Yokaichiba, Chiba",", Chiba",Other / Non-US,Unknown,7.55,0,4
 POINT (140.6537613 35.7045756),Indonesia Asahi Mosque / Madjid,Indonesia Asahi,Asahi,,Chiba,"Asahi, Chiba",", Chiba",Other / Non-US,Unknown,9.94,0,1
 POINT (139.3770996 36.12557109999999),Kumagaya Musollah,Kumagaya Musollah,Kumagaya,,Saitama,"Kumagaya, Saitama",", Saitama",Other / Non-US,Unknown,7.39,0,3
 POINT (139.5084733 36.1390477),Masjid Hazrat Bilal (RA),Bilal,Hanyu,,Saitama,"Hanyu, Saitama",", Saitama",Other / Non-US,Unknown,3.32,1,4
-POINT (139.5267752 36.1847774),Hanyu Mosque/Masjid,Generic Islamic Center / Masjid,Hanyu,,Saitama,"Hanyu, Saitama",", Saitama",Other / Non-US,Unknown,3.32,3,6
-POINT (139.777849 35.7059919),"As-Salaam Masjid, Okachimachi",Salaam / Salam,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.21,12,18
-POINT (139.6996275 35.70203300000001),Shin-okubo Mosque,Shin Okubo,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.46,13,19
-POINT (139.776677 35.6910818),Prayer Room in Hostel DEN,Prayer Room In Hostel Den,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.4,11,18
+POINT (139.5267752 36.1847774),Hanyu Mosque/Masjid,Generic Islamic Center / Masjid,Hanyu,,Saitama,"Hanyu, Saitama",", Saitama",Other / Non-US,Unknown,3.32,3,5
+POINT (139.777849 35.7059919),"As-Salaam Masjid, Okachimachi",Salaam / Salam,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.21,11,17
+POINT (139.6996275 35.70203300000001),Shin-okubo Mosque,Shin Okubo,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.46,12,18
+POINT (139.776677 35.6910818),Prayer Room in Hostel DEN,Prayer Room In Hostel Den,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,0.4,10,17
 POINT (139.8293794 36.08486850000001),Jamiya Masjid Minhaj Ul Quran Sakai japan,Quran,Sakai,,Ibaraki,"Sakai, Ibaraki",", Ibaraki",Other / Non-US,Unknown,1.79,2,5
 POINT (139.8581231 36.0734369),Al Mustafa Masjid,Mustafa,Iwai,,Ibaraki,"Iwai, Ibaraki",", Ibaraki",Other / Non-US,Unknown,1.79,2,5
 POINT (139.8440844 36.0164818),New Noor ul Huda masjid Juma 12:30,Huda,Iwai,,Ibaraki,"Iwai, Ibaraki",", Ibaraki",Other / Non-US,Unknown,4.01,2,4
@@ -83,21 +78,20 @@ POINT (138.2917491 36.64593869999999),MASJID E QUBA,Quba,Suzaka,,Nagano,"Suzaka,
 POINT (137.9360487 36.1477484),Masjid Jamia Al Iman,Iman / Emaan,Shiojiri,,Nagano,"Shiojiri, Nagano",", Nagano",Other / Non-US,Unknown,24.14,0,0
 POINT (137.188412 35.3527417),Toki Masjid,Tokyo Camii Diyanet Turkish Culture,Toki,,Gifu,"Toki, Gifu",", Gifu",Other / Non-US,Unknown,10.16,0,0
 POINT (137.104081 35.1969305),Seto Masjid,Generic Islamic Center / Masjid,Seto,,Aichi,"Seto, Aichi",", Aichi",Other / Non-US,Unknown,8.09,0,4
-POINT (137.1600021 35.0890817),Toyota city Islamic Center,Ota,Toyota,Toyota-shi,Aichi,"Toyota, Aichi","Toyota-shi, Aichi",Other / Non-US,Unknown,4.63,1,4
-POINT (136.8529099 35.0966975),Nagoya Port Masjid,Nagoya,Kanie,,Aichi,"Kanie, Aichi",", Aichi",Other / Non-US,Unknown,2.67,1,8
-POINT (136.9577626 35.1532766),Higashi Nagoya Islamic Center (HIC),Nagoya,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.26,3,8
-POINT (136.8711236 35.1774263),Nagoya Mosque.,Nagoya,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,0.0,4,10
+POINT (137.1600021 35.0890817),Toyota city Islamic Center,Ota,Toyota,Toyota-shi,Aichi,"Toyota, Aichi","Toyota-shi, Aichi",Other / Non-US,Unknown,4.63,1,3
+POINT (136.8529099 35.0966975),Nagoya Port Masjid,Nagoya Port,Kanie,,Aichi,"Kanie, Aichi",", Aichi",Other / Non-US,Unknown,2.67,1,7
+POINT (136.9577626 35.1532766),Higashi Nagoya Islamic Center (HIC),Higashi Nagoya,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.26,3,7
+POINT (136.8711236 35.1774263),Nagoya Mosque.,Nagoya Port,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.88,3,9
 POINT (137.0198864 35.300518),Kasugai Masjid Jan Academy,Kasugai Jan,Kasugai,,Aichi,"Kasugai, Aichi",", Aichi",Other / Non-US,Unknown,5.5,0,3
 POINT (136.741624 35.45855100000001),Gifu Islamic Complex,Gifu Complex,Gifu-shi,,Gifu,"Gifu-shi, Gifu",", Gifu",Other / Non-US,Unknown,1.92,1,2
 POINT (136.7165457 35.4396215),Masjid Kida,Kida,Gifu-shi,,Gifu,"Gifu-shi, Gifu",", Gifu",Other / Non-US,Unknown,1.92,1,3
 POINT (136.6220292 35.3218265),Ogaki Masjid,Generic Islamic Center / Masjid,Ogaki,,Gifu,"Ogaki, Gifu",", Gifu",Other / Non-US,Unknown,9.73,0,1
-POINT (136.8468357 35.2863656),Masjid Ichinomiya,Ichinomiya,Iwakura,,Aichi,"Iwakura, Aichi",", Aichi",Other / Non-US,Unknown,4.4,1,9
-POINT (136.9223772 35.3024145),Komaki Mosque,Generic Islamic Center / Masjid,Komaki,,Aichi,"Komaki, Aichi",", Aichi",Other / Non-US,Unknown,4.4,1,8
+POINT (136.8468357 35.2863656),Masjid Ichinomiya,Ichinomiya,Iwakura,,Aichi,"Iwakura, Aichi",", Aichi",Other / Non-US,Unknown,4.4,1,8
+POINT (136.9223772 35.3024145),Komaki Mosque,Generic Islamic Center / Masjid,Komaki,,Aichi,"Komaki, Aichi",", Aichi",Other / Non-US,Unknown,4.4,1,7
 POINT (136.8386989 35.392934),Gifu Fatih Mosque,Gifu Fatih,Kakamigahara,,Gifu,"Kakamigahara, Gifu",", Gifu",Other / Non-US,Unknown,7.1,0,4
-POINT (136.8985217 35.1928755),Masjid Indonesia Nagoya,Nagoya,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.88,5,10
-POINT (137.0852379 34.9854042),Masjid Shin Anjo,Shin Anjo,Anjo,,Aichi,"Anjo, Aichi",", Aichi",Other / Non-US,Unknown,0.0,2,4
-POINT (137.0955264 35.0477169),Masjidul Hasanath - Toyota Jummah Mosque,Masjidul Hasanath,Toyota,Toyota-shi,Aichi,"Toyota, Aichi","Toyota-shi, Aichi",Other / Non-US,Unknown,4.34,3,3
-POINT (137.0251376 34.87072920000001),Masjid Darussalam Nishio,Darussalam Nishio,Nishio,,Aichi,"Nishio, Aichi",", Aichi",Other / Non-US,Unknown,8.62,0,2
+POINT (136.8985217 35.1928755),Masjid Indonesia Nagoya,Indonesia Ueda,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.88,4,9
+POINT (137.0955264 35.0477169),Masjidul Hasanath - Toyota Jummah Mosque,Masjidul Hasanath,Toyota,Toyota-shi,Aichi,"Toyota, Aichi","Toyota-shi, Aichi",Other / Non-US,Unknown,4.34,2,2
+POINT (137.0251376 34.87072920000001),Masjid Darussalam Nishio,Darussalam Nishio,Nishio,,Aichi,"Nishio, Aichi",", Aichi",Other / Non-US,Unknown,8.62,0,1
 POINT (136.5439192 34.8758979),Masjid UMMI,Ummi,Suzuka,,Mie,"Suzuka, Mie",", Mie",Other / Non-US,Unknown,3.96,1,2
 POINT (137.4152337 34.698676),Toyohashi Mosque,Generic Islamic Center / Masjid,Toyohashi,,Aichi,"Toyohashi, Aichi",", Aichi",Other / Non-US,Unknown,4.32,1,1
 POINT (137.3591815 34.7410194),Masjid Al-Hidayah Toyohashi,Hidayah,Toyohashi,,Aichi,"Toyohashi, Aichi",", Aichi",Other / Non-US,Unknown,4.32,1,1
@@ -105,20 +99,20 @@ POINT (136.5263308 34.9313827),Suzuka Masjid,Suzuka,Komono,,Mie,"Komono, Mie",",
 POINT (136.5285349 34.7455384),Mie Mosque,Darul Mushaf Islamiyah,Tsu-shi,,Mie,"Tsu-shi, Mie",", Mie",Other / Non-US,Unknown,9.05,0,1
 POINT (136.1564519 35.1740848),MASJID AN-NUR NOTOGAWA,Noor / Nur,Youkaichi,,Shiga Prefecture,"Youkaichi, Shiga Prefecture",", Shiga Prefecture",Other / Non-US,Unknown,16.15,0,0
 POINT (135.9573957 35.0063471),Shiga Masjid,Shiga,Kusatsu,,Shiga Prefecture,"Kusatsu, Shiga Prefecture",", Shiga Prefecture",Other / Non-US,Unknown,10.17,0,0
-POINT (135.4955536 34.6512841),Masjid Istiqlal Osaka,Istiqlal Osaka,Osaka-shi,,Osaka,"Osaka-shi, Osaka",", Osaka",Other / Non-US,Unknown,0.0,5,6
-POINT (135.1879017 34.6961945),Kobe Muslim Mosque,Generic Islamic Center / Masjid,Kobe,,Hyogo,"Kobe, Hyogo",", Hyogo",Other / Non-US,Unknown,0.0,2,2
-POINT (135.4449598 34.7083144),Osaka Masjid,Istiqlal Osaka,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,5,7
-POINT (135.429998 34.6554126),Prayer room in Tempozan Marketplace (3F),Prayer Room In Tempozan Marketplace,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,3.38,5,6
-POINT (135.5014276 34.663159),Prayer Room At Namba City,Prayer Room Namba,Osaka-shi,,Osaka,"Osaka-shi, Osaka",", Osaka",Other / Non-US,Unknown,0.89,6,6
-POINT (135.4306783 34.7043128),OSAKA GRAND MASJID,Istiqlal Osaka,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,3,6
-POINT (135.5325269 34.8332725),Osaka Ibaraki Mosque,Osaka Ibaraki,Ibaraki,,Osaka,"Ibaraki, Osaka",", Osaka",Other / Non-US,Unknown,9.96,0,1
+POINT (135.4955536 34.6512841),Masjid Istiqlal Osaka,Osaka,Osaka-shi,,Osaka,"Osaka-shi, Osaka",", Osaka",Other / Non-US,Unknown,0.89,4,5
+POINT (135.1879017 34.6961945),Kobe Muslim Mosque,Generic Islamic Center / Masjid,Kobe,,Hyogo,"Kobe, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,1,1
+POINT (135.4449598 34.7083144),Osaka Masjid,Osaka,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,4,6
+POINT (135.429998 34.6554126),Prayer room in Tempozan Marketplace (3F),Prayer Room In Tempozan Marketplace,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,3.38,4,5
+POINT (135.5014276 34.663159),Prayer Room At Namba City,Prayer Room Namba,Osaka-shi,,Osaka,"Osaka-shi, Osaka",", Osaka",Other / Non-US,Unknown,0.89,5,5
+POINT (135.4306783 34.7043128),OSAKA GRAND MASJID,Osaka,Amagasaki,,Hyogo,"Amagasaki, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,3,5
+POINT (135.5325269 34.8332725),Osaka Ibaraki Mosque,Osaka,Ibaraki,,Osaka,"Ibaraki, Osaka",", Osaka",Other / Non-US,Unknown,9.96,0,1
 POINT (135.7811676 35.03501260000001),Kyoto Central Masjid,Kyoto,Kamigyo-ku,Kyoto-shi,Kyoto,"Kamigyo-ku, Kyoto","Kyoto-shi, Kyoto",Other / Non-US,Unknown,1.12,2,3
 POINT (135.7696753 35.0217946),Kyoto Islamic Cultural Center,Kyoto,Kamigyo-ku,Kyoto-shi,Kyoto,"Kamigyo-ku, Kyoto","Kyoto-shi, Kyoto",Other / Non-US,Unknown,0.88,2,3
 POINT (135.7707043 35.009122),Prayer room@Mabrur,Prayer Room Mabrur,Kyoto,,Kyoto,"Kyoto, Kyoto",", Kyoto",Other / Non-US,Unknown,0.88,2,3
 POINT (135.7877565 34.933393),Masjid Al-Huda,Huda,Uji,,Kyoto,"Uji, Kyoto",", Kyoto",Other / Non-US,Unknown,5.32,0,3
 POINT (134.6920764 34.8310433),Himeji Central Masjid,Generic Islamic Center / Masjid,Himeji,,Hyogo,"Himeji, Hyogo",", Hyogo",Other / Non-US,Unknown,17.29,0,0
 POINT (134.9956739 34.8094983),アルマイダ ALMAIDAH JAPAN,Maidah Japan,Miki,,Hyogo,"Miki, Hyogo",", Hyogo",Other / Non-US,Unknown,13.43,0,0
-POINT (135.2006057 34.703029),Hyogo Masjid Jan Academy,Hyogo Jan,Kobe,,Hyogo,"Kobe, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,2,2
+POINT (135.2006057 34.703029),Hyogo Masjid Jan Academy,Hyogo Jan,Kobe,,Hyogo,"Kobe, Hyogo",", Hyogo",Other / Non-US,Unknown,0.86,1,1
 POINT (133.9271619 34.6881253),Okayama Islamic Centre,Okayama,Okayama-shi,,Okayama,"Okayama-shi, Okayama",", Okayama",Other / Non-US,Unknown,2.14,1,1
 POINT (133.9260479 34.6572388),Okayama Central Mosque,Okayama,Okayama-shi,,Okayama,"Okayama-shi, Okayama",", Okayama",Other / Non-US,Unknown,2.14,1,1
 POINT (133.7427465 34.54329269999999),ﾏｽｼﾞﾄﾞ･ｲﾝﾄﾞﾈｼｱ･倉敷,Generic Islamic Center / Masjid,Kurashiki,,Okayama,"Kurashiki, Okayama",", Okayama",Other / Non-US,Unknown,13.06,0,0
@@ -136,9 +130,9 @@ POINT (131.2432968 33.564205),Nakatsu mosque,Generic Islamic Center / Masjid,Nak
 POINT (130.2999554 33.2387753),MASJID SAGA,Tuba Tana Sagamihara,Saga-shi,,Saga Prefecture,"Saga-shi, Saga Prefecture",", Saga Prefecture",Other / Non-US,Unknown,4.1,1,1
 POINT (130.3706299 33.2343818),masjid zakrya saga,Zakrya Saga,Okawa,,Saga Prefecture,"Okawa, Saga Prefecture",", Saga Prefecture",Other / Non-US,Unknown,4.1,1,1
 POINT (130.7311818 32.8144972),Kumamoto Islamic Center (Kumamoto Masjid),Generic Islamic Center / Masjid,Kumamoto,,Kumamoto,"Kumamoto, Kumamoto",", Kumamoto",Other / Non-US,Unknown,35.75,0,0
-POINT (130.5495762 31.5590424),Kagoshima Islamic Culture Center: Kagoshima Masjid,Kagoshima Culture Kagoshima,Kagoshima-shi,,Kagoshima,"Kagoshima-shi, Kagoshima",", Kagoshima",Other / Non-US,Unknown,37.32,0,0
+POINT (130.5495762 31.5590424),Kagoshima Islamic Culture Center: Kagoshima Masjid,Kagoshima Culture Kagoshima,Kagoshima-shi,,Kagoshima,"Kagoshima-shi, Kagoshima",", Kagoshima",Other / Non-US,Unknown,18.81,0,0
 POINT (131.4229893 31.8300879),Miyazaki Masjid （mosque),Miyazaki,Miyazaki-shi,,Miyazaki,"Miyazaki-shi, Miyazaki",", Miyazaki",Other / Non-US,Unknown,19.55,0,0
-POINT (131.0902852 31.8419838),Miyakonojo Mosque,Generic Islamic Center / Masjid,Miyakonojo,,Miyazaki,"Miyakonojo, Miyazaki",", Miyazaki",Other / Non-US,Unknown,19.55,0,0
+POINT (131.0902852 31.8419838),Miyakonojo Mosque,Generic Islamic Center / Masjid,Miyakonojo,,Miyazaki,"Miyakonojo, Miyazaki",", Miyazaki",Other / Non-US,Unknown,18.67,0,0
 POINT (129.8629823 32.7685658),Nagasaki masjid,Nagasaki,Nagasaki-shi,,Nagasaki,"Nagasaki-shi, Nagasaki",", Nagasaki",Other / Non-US,Unknown,41.19,0,0
 POINT (134.5124336 34.0817787),Tokushima Mosque,Tokushima,Tokushima-shi,,Tokushima,"Tokushima-shi, Tokushima",", Tokushima",Other / Non-US,Unknown,39.44,0,0
 POINT (135.3092841 34.2594898),Halal Center Iwade & Masjid Baiturrahman,Halal Iwade Baiturrahman,Iwade,,Wakayama,"Iwade, Wakayama",", Wakayama",Other / Non-US,Unknown,7.75,0,1
@@ -151,7 +145,7 @@ POINT (137.1011574 36.7452154),TOYAMA MASJID,Toyama,Kuragaki-kosugi,,Toyama,"Kur
 POINT (137.1876047 36.7015617),Toyama Muslim center TMC,Toyama,Toyama-shi,,Toyama,"Toyama-shi, Toyama",", Toyama",Other / Non-US,Unknown,5.66,0,1
 POINT (137.744095 34.680031),Mohammadi Masjid,Mohammadi,Hamamatsu,,Shizuoka,"Hamamatsu, Shizuoka",", Shizuoka",Other / Non-US,Unknown,18.73,0,0
 POINT (138.3702885 34.9240897),shizuoka muslim assosiation mushola,Shizuoka Sosiation Mushola,Shizuoka-shi,,Shizuoka,"Shizuoka-shi, Shizuoka",", Shizuoka",Other / Non-US,Unknown,39.33,0,0
-POINT (136.7709841 35.1863248),Mosque Tsushima Ayasofya IGMG,Sufi,Aisai,Aisai-shi,Aichi,"Aisai, Aichi","Aisai-shi, Aichi",Other / Non-US,Unknown,5.69,0,8
+POINT (136.7709841 35.1863248),Mosque Tsushima Ayasofya IGMG,Sufi,Aisai,Aisai-shi,Aichi,"Aisai, Aichi","Aisai-shi, Aichi",Other / Non-US,Unknown,5.69,0,7
 POINT (135.1767562 34.2356807),Masjid Al Da’wah & Japan Da’wah Centre Wakayama,Japan Wakayama,Wakayama-shi,,Wakayama,"Wakayama-shi, Wakayama",", Wakayama",Other / Non-US,Unknown,7.75,0,1
 POINT (140.0764513 36.9537404),MASJID RIAZ-UL-JANNAH,Jannah,Kuroiso,,Tochigi,"Kuroiso, Tochigi",", Tochigi",Other / Non-US,Unknown,14.34,0,0
 POINT (139.9162253 36.5494182),Utsunomiya Islamic Culture Center (UICC),Utsunomiya Culture,Utsunomiya-shi,,Tochigi,"Utsunomiya-shi, Tochigi",", Tochigi",Other / Non-US,Unknown,5.86,0,1
@@ -185,24 +179,23 @@ POINT (142.3399642 43.7825158),Asahikawa Masjid,Ahikawa,Asahikawa,Asahikawa-shi,
 POINT (142.352386 43.769893),Masjid Nusantara Asahikawa,Nusantara,Asahikawa,Asahikawa-shi,Hokkaido,"Asahikawa, Hokkaido","Asahikawa-shi, Hokkaido",Other / Non-US,Unknown,1.07,1,1
 POINT (140.3100072 38.4162899),YAMAGATA MUSALLA,Yamagata,Sagae,,Yamagata,"Sagae, Yamagata",", Yamagata",Other / Non-US,Unknown,29.85,0,0
 POINT (139.4643756 35.78549930000001),Masjid Al Huda,Huda,Tokorozawa,,Saitama,"Tokorozawa, Saitama",", Saitama",Other / Non-US,Unknown,7.96,0,3
-POINT (139.3396578 35.9717862),MASJID USMAN,Usman,Morohongo,,Saitama,"Morohongo, Saitama",", Saitama",Other / Non-US,Unknown,0.0,2,3
-POINT (135.502701 34.5934008),Japan Da’wah Centre & Masjid Al Da’wah,Otsuka Japan,Sakai,,Osaka,"Sakai, Osaka",", Osaka",Other / Non-US,Unknown,4.02,3,6
-POINT (136.8114752 35.0782155),Jamia Masjid Khatm E Nabuwwat Tobishima,Jami / Jamia,Kanie,,Aichi,"Kanie, Aichi",", Aichi",Other / Non-US,Unknown,2.67,1,8
-POINT (136.9384546 35.1625051),AICA Mosque,Aica,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.26,5,11
-POINT (136.912758 35.1580197),Naka Ward Mosque,Naka Ward,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.48,5,10
-POINT (136.8711236 35.1774263),Nagoya Mosque.,Nagoya,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,0.0,4,10
-POINT (137.0852379 34.9854042),Masjid Shin Anjo,Shin Anjo,Anjo,,Aichi,"Anjo, Aichi",", Aichi",Other / Non-US,Unknown,0.0,2,4
+POINT (135.502701 34.5934008),Japan Da’wah Centre & Masjid Al Da’wah,Otsuka Japan,Sakai,,Osaka,"Sakai, Osaka",", Osaka",Other / Non-US,Unknown,4.02,2,5
+POINT (136.8114752 35.0782155),Jamia Masjid Khatm E Nabuwwat Tobishima,Jami / Jamia,Kanie,,Aichi,"Kanie, Aichi",", Aichi",Other / Non-US,Unknown,2.67,1,7
+POINT (136.9384546 35.1625051),AICA Mosque,Aica,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.26,4,10
+POINT (136.912758 35.1580197),Naka Ward Mosque,Naka Ward,Nagoya-shi,,Aichi,"Nagoya-shi, Aichi",", Aichi",Other / Non-US,Unknown,1.48,4,9
+POINT (137.0852379 34.9854042),Masjid Shin Anjo,Shin Anjo,Anjo,,Aichi,"Anjo, Aichi",", Aichi",Other / Non-US,Unknown,4.34,1,3
 POINT (127.7965882 26.3143146),AEON MALL Okinawa Rycom Mosque,Aeon Mall Okinawa Rycom,Okinawa,,Okinawa,"Okinawa, Okinawa",", Okinawa",Other / Non-US,Unknown,5.24,0,4
 POINT (127.7634164 26.2445395),"Okinawa Masjid, Okinawa Islamic Culture Center (OICC)",Okinawa Okinawa Culture,Ginowan,,Okinawa,"Ginowan, Okinawa",", Okinawa",Other / Non-US,Unknown,0.17,1,2
 POINT (127.7610301 26.2433806),Nishihara Masjid,Nishihara,Ginowan,,Okinawa,"Ginowan, Okinawa",", Okinawa",Other / Non-US,Unknown,0.17,1,2
 POINT (127.8273809 26.4328211),Ishikawa Masjid,Generic Islamic Center / Masjid,Ishikawa,,Okinawa,"Ishikawa, Okinawa",", Okinawa",Other / Non-US,Unknown,0.45,1,2
 POINT (127.8210072 26.4360914),Masjid Seiko Rokaiya Noor Okinawa Islamic Center,Noor / Nur,Ishikawa,,Okinawa,"Ishikawa, Okinawa",", Okinawa",Other / Non-US,Unknown,0.45,1,2
-POINT (139.7447301 35.6507078),TAMACHI MUSALLA (604 - 2100E),Tamachi,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.93,12,18
-POINT (139.7763901 35.6293234),Odaiba Prayer room (5th Floor Decks Seaside Mall),Odaiba Prayer Room,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.31,8,18
+POINT (139.7447301 35.6507078),TAMACHI MUSALLA (604 - 2100E),Tamachi,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,1.93,11,17
+POINT (139.7763901 35.6293234),Odaiba Prayer room (5th Floor Decks Seaside Mall),Odaiba Prayer Room,Tokyo,,Tokyo,"Tokyo, Tokyo",", Tokyo",Other / Non-US,Unknown,2.31,7,17
 POINT (140.0293945 35.7722463),FUJI AL-MADANI MASJID,Madani,Shiroi,,Chiba,"Shiroi, Chiba",", Chiba",Other / Non-US,Unknown,3.42,1,4
 POINT (139.3331339 35.7414651),Fussa masjid,Generic Islamic Center / Masjid,Fussa,,Tokyo,"Fussa, Tokyo",", Tokyo",Other / Non-US,Unknown,5.33,0,2
 POINT (139.6088266 35.4659278),YOKOHAMA MUSALAH,Generic Islamic Center / Masjid,Yokohama,,Kanagawa,"Yokohama, Kanagawa",", Kanagawa",Other / Non-US,Unknown,5.42,0,3
 POINT (139.455129 35.5480604),MACHIDA MASJID,Sakaimachi Darusslam Gunma,Machida,Machida-shi,Tokyo,"Machida, Tokyo","Machida-shi, Tokyo",Other / Non-US,Unknown,4.14,1,4
 POINT (138.6615461 35.5030472),Prayer Room,Prayer Room Jr Travel Service Marunouchi Entrance,Fujikawaguchiko,,Yamanashi,"Fujikawaguchiko, Yamanashi",", Yamanashi",Other / Non-US,Unknown,5.64,0,1
-POINT (139.6995734 36.3349501),OHIRA NUR MASJID,Noor / Nur,Tochigi,,Tochigi,"Tochigi, Tochigi",", Tochigi",Other / Non-US,Unknown,5.36,0,4
+POINT (139.6995734 36.3349501),OHIRA NUR MASJID,Noor / Nur,Tochigi,,Tochigi,"Tochigi, Tochigi",", Tochigi",Other / Non-US,Unknown,5.36,0,3
 POINT (140.3311124 36.2249666),"Anwar-e Madinah Masjid(ishioka,omitama)",Madinah / Medina,Ishioka,,Ibaraki,"Ishioka, Ibaraki",", Ibaraki",Other / Non-US,Unknown,1.73,1,2
+POINT (130.8049099 31.722849),Kirishima Masjid,Kirishima,Kokubu-matsuki,,Kagoshima,"Kokubu-matsuki, Kagoshima",", Kagoshima",Other / Non-US,Unknown,18.67,0,0

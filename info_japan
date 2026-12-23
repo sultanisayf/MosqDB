@@ -1,0 +1,55 @@
+Loading mosques.csv...
+Reverse geocoding coordinates...
+Loading formatted geocoded file...
+Mapping counties to official U.S. Metro Areas (BLS/Census)...
+Could not fetch BLS crosswalk (HTTP Error 403: Forbidden); skipping metro_area.
+Calculating spatial density metrics...
+/home/artix/l/scrip.py:398: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.drop(columns=["_cleaned", "_core", "_key"], inplace=True, errors="ignore")
+
+Saved 207 rows to mosques_grouped.csv.
+
+Top 15 States by Mosque Count:
+state
+Aichi       20
+Tokyo       18
+Saitama     17
+Chiba       16
+Ibaraki     15
+Gunma        9
+Tochigi      9
+Hyogo        8
+Kanagawa     7
+Nagano       6
+Osaka        5
+Gifu         5
+Kyoto        5
+Miyagi       5
+Hokkaido     5
+Name: count, dtype: int64
+
+Breakdown by U.S. Region:
+us_region
+Other / Non-US    207
+Name: count, dtype: int64
+
+Spatial Density Summary (Miles):
+       nearest_mosque_miles  mosques_within_5mi  mosques_within_10mi
+count                207.00              207.00               207.00
+mean                   9.60                1.56                 4.07
+std                   11.71                2.83                 5.08
+min                    0.00                0.00                 0.00
+25%                    1.90                0.00                 0.00
+50%                    5.19                0.00                 3.00
+75%                   13.99                2.00                 6.00
+max                   64.36               13.00                20.00
+
+Top 15 Greater Metro Areas:
+metro_area
+Unknown    207
+Name: count, dtype: int64
+
+
+fb1f33d39197c716799e5dd08efccb2e117b0a1165952e26a729d0a33416ee05  mosques_grouped.csv
+89f744e45df89985614e4d4858809b1217ed46dce733fd3db18e231726f4ce14  mosques.csv
